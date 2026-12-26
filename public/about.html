@@ -7,128 +7,151 @@
     <!-- The style.css file allows you to change the look of your web pages.
          If you include the next line in all your web pages, they will all share the same look.
          This makes it easier to make new pages for your site. -->
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="./style.css" rel="stylesheet" type="text/css" media="all">
+    <style>
+      @font-face {
+        font-family: "Pixel Operator";
+        src: url(https://clearfish.neocities.org/pixel_operator/pixeloperator-webfont.woff);
+      }
+    </style>
   </head>
   <body>
 
     <div class="main">
-      <a href="./index.html"><div class=header>
-        <h1>Header gonna header</h1>
-      </div></a>
-    
-      <div class="navbar">
-        <ul>
-          <li><a href="./about.html">About</a></li>
-          <li><a href="">Sitemap</a></li>
-          <li><a href="">Blog</a></li>
-        </ul>
-      </div>
+      <a href="./index.html" class="header">
+          <h1>Chronicles of a 2-legged fish</h1>
+          <h2><span>𓆝 𓆟 𓆞𓆝 𓆟 𓆞</span></h2>
+      </a>
       
       <div class="content">
-        <div class="navigation">
-          <h2>Navigation</h2>
-          
-          <h3>Creations</h3>
-          <ul>
-            <li><a href="">Digital & Traditional Art</a></li>
-            <li><a href="">Graphics, Rendering & Tech Art</a></li>
-            <li><a href="">Misc Programming</a></li>
-            <li><a href="">Writing</a></li>
-              <ul>
-                <li><a href="">OC Zone</a></li>
-              </ul>
-            <li><a href="">Model Making</a></li>
-            <li><a href="">Crochet</a></li>
-          </ul>
-          
-          <h3>General Interests</h3>
-          <ul>
-            <li><a href="">100 Medias</a></li>
-            <li><a href="">Cooking</a></li>
-            <li><a href="">Music</a></li>
-            <li><a href="">Fashion</a></li>
-            <li><a href="">Books</a></li>
-            <li><a href="">Movies/TV</a></li>
-            <li><a href="">Games</a></li>
-          </ul>
-          
-          <h3>More specific things I like</h3>
-          <ul>
-            <li><a href="">Long AF Visual Novels</a></li>
-            <li><a href="">Reality TV</a></li>
-            <li><a href="">Board Games</a></li>
-            <li><a href="">Daily Games</a></li>
-            <li><a href="">Boats & Shipwrecks</a></li>
-            <li><a href="">Fruit Stickers</a></li>
-            <li><a href="">Magic & Mysticism</a></li>
-            <li><a href="">Textbooks I'm Reading</a></li>
-            <li><a href="">Museums</a></li>
-            <li><a href="">Geography Trivia</a></li>
-          </ul>
-          
-          <h3>Things I want to get into</h3>
-          <ul>
-            <li><a href="">Game Dev</a></li>
-            <li><a href="">Cosplay</a></li>
-            <li><a href="">DIY Clothing</a></li>
-            <li><a href="">Fermentation</a></li>
-          </ul>
+        <div class="side-content-container">
+          <nav>
+            <ul class="navbar">
+              <a href="./about.html"><li><p>&gt; About</p></li></a>
+              <a href="./medialog.html"><li><p>&gt; Medialog</p></li></a>
+              <a href="./creations.html"><li><p>&gt; Creations</p></li></a>
+              <a href="./hobbies.html"><li><p>&gt; Other Hobbies</p></li></a>
+              <a href="./blog.html"><li><p>&gt; Blog</p></li></a>
+            </ul>
+          </nav>
         </div>
         
-        <div class="main-content">
-          <h2>About</h2>
-          <ul>
-            <li><strong>Name</strong>: Clear</li>
-            <li><strong>Pronouns</strong>: He/him</li>
-            <li><strong>Age</strong>: Early 20s</li>
-            <li><strong>About</strong>: Guy who likes too many things. I studied computer graphics and rendering in university since my greedy ass wanted to do both programming and art. <br><br> I'm genuinely into some bullshit (as you can see on the left). I also make stuff. Someday I'll have a longterm project to work on...</li>
-          </ul>
-          <p style="text-align:center;">Check out my <a href="https://www.instagram.com/clearfish0/">art Instagram</a>!</p>
+        <div class="main-content-container">
+          <div class="content-box">
+            <h2 class="content-heading">About Me</h2>
+            <div class="horizontal-content">
+              <img class="profile" src="https://pbs.twimg.com/profile_images/2043218662023221248/mKqVMQKX_400x400.jpg"></img>
+              <ul>
+                <li><strong>Name</strong>: Clear</li>
+                <li><strong>Pronouns</strong>: He/him</li>
+                <li><strong>Age</strong>: Early 20s</li>
+                <li><strong>About</strong>: I studied engineering in university. Now I spend my free time persuing random creative endeavors. </li>
+              </ul>
+            </div>
           
-          <table class="likes-table">
-            <tr>
-              <th>Likes</th>
-              <th>Dislikes</th>
-            </tr>
-            <tr>
-              <td>Vietnamese Coffee</td>
-              <td>Bananas</td>
-            </tr>
-            <tr>
-              <td>Sweaters</td>
-              <td>Artificial smells</td>
-            </tr>
-            <tr>
-              <td>Cats</td>
-              <td>Painted book edges</td>
-            </tr>
-          </table>
-          
-          <div style="text-align:center;margin-top:10px;">
-            <img src="https://i.imgur.com/RDt6LqI.png">
-            <img src="https://i.ibb.co/5Wxqwv6Q/Chinese.png">
-            <img src="https://i.ibb.co/3y5xHKXJ/Canadian.png">
-            <img src="https://i.ibb.co/xn4CX7B/American.png">
+            <table class="likes-table">
+              <tr>
+                <th>Likes</th>
+                <th>Dislikes</th>
+              </tr>
+              <tr>
+                <td>Vietnamese Coffee</td>
+                <td>Bananas</td>
+              </tr>
+              <tr>
+                <td>Sweaters</td>
+                <td>Artificial smells</td>
+              </tr>
+              <tr>
+                <td>Nudibranches</td>
+                <td>Painted book edges</td>
+              </tr>
+            </table>
+
+            <h3>About this site...</h3>
+            <p>I grew up on the roleplay forums of virtual pet sites like Chicken Smoothie and Magistream. But, by the time I was in middle school, the age of the forum was coming to an end...</p>
+            <p>My goal for this site is to have a place to record my thoughts about the things that I like, and to talk about my hobbies. Feel free to look around and post a message on my board if you wish!</p>
+
+            <h3>Fun Facts</h3>
+            <ul>
+              <li>I'm trying all the Vietnamese coffee in my city. Current count of places I've visited: <strong>5</strong></li>
+              <li>I've lived in 3 different U.S. cities.</li>
+              <li>I've never broken a bone.</li>
+            </ul>
+          </div>
+          <div class="content-box">
+            <h2 class="content-heading">Favorites</h2>
+            <br>
+            <strong>Animals</strong>: Octopuses, nudibranches, cats
+            <br>
+            <strong>Books</strong>: The Three Body Problem, Death on the Nile
+            <br>
+            <strong>Games</strong>: Inscryption, 13 Sentinels, 9 Hours 9 Persons 9 Doors
+            <br>
+            <strong>Board Games</strong>: Wingspan, Terraforming Mars
+            <br>
+            <strong>Food</strong>: Pho, Indian curry, cilantro, enoki mushrooms
+            <br>
+            <strong>Movies</strong>: Bullet Train, Wall-E
+            <br>
+            <strong>TV Shows</strong>: Kamen Rider Build, Big Brother
+            <br>
+            <strong>Manga</strong>: Imawa no kuni no Alice, Chainsaw Man
+            <br>
+            <strong>Pokemon:</strong> I <3 object mons
+            <div class="horizontal-flex">
+              <a href="https://archives.bulbagarden.net/w/index.php?curid=253080"><img src="https://archives.bulbagarden.net/media/upload/0/05/579MS8.png" alt="Reuniclus"></a>
+              <a href="https://archives.bulbagarden.net/w/index.php?curid=253211"><img src="https://archives.bulbagarden.net/media/upload/3/31/756MS8.png" alt="Shiinotic"></a>
+              <a href="https://archives.bulbagarden.net/w/index.php?curid=253103"><img src="https://archives.bulbagarden.net/media/upload/3/38/609MS8.png" alt="Chandelure"></a>
+              <a href="https://archives.bulbagarden.net/w/index.php?curid=253234"><img src="https://archives.bulbagarden.net/media/upload/2/25/781MS8.png" alt="Dhelmise"></a>
+              <a href="https://archives.bulbagarden.net/w/index.php?curid=231141"><img src="https://archives.bulbagarden.net/media/upload/4/4b/855MS8.png" alt="Polteageist"></a>
+              <a href="https://archives.bulbagarden.net/w/index.php?curid=311396"><img src="https://archives.bulbagarden.net/media/upload/1/1b/Menu_HOME_0969.png" alt="Glimmet" style="width:46px;height:46px;"></a>
+            </div>
+
           </div>
           
-          <h3>My Story</h3>
-          <p>I grew up on the roleplay forums of virtual pet sites like Chicken Smoothie and Magistream, at an age where I was breaking TOS just by being there. I spent a large chunk of my formative years on Warriorcatsrpg.com, where I'd spend hours creating characters and writing with others.</p>
-          <p>By the time I was in middle school, the age of the forum was coming to an end. I didn't know I was living in the golden age of the internet until it was already half-over. I'm not gonna lie, I'm so jealous of people who were able to experience the peak of Gaia Online and Maplestory. Maybe it's why I keep saying I was born a generation too late...</p>
-          <p>Anyways, this site is my way of trying to recreate that feeling. I'm not really the biggest fan of social media and centralized internet. I think a lot of users here think the same way.</p>
-          
-          <h3>Who Am I?</h3>
-          <p>Sometimes I feel as if everyone knows who they are and what they want to be except for me. I'm the kind of person that grew up feeling sort of ashamed for being myself due to a mix of upbringing and societal factors. In my adulthood I'm trying to unlearn that by dressing how I want, liking what I want, and being "myself".</p>
-          <p>...Whoever that is.</p>
-          <p>It's a work in progress, but this site is part of that journey. Life is too short to give a damn about what other people will think, isn't it?</p>
-          
-          <h3>Names</h3>
-          <p>In 2020, I decided to go by the name <strong>Sigma</strong> online. Obviously this decision aged kinda poorly once <em>that meme</em> rolled around. I still go by that name around my friends, so you may see people calling me that, but Clear is my "I'm tired of the same joke" name.</p>
-
         </div>
         
-        <div class="others">
-          <h2>Other Stuff</h2>
-          <p>right</p>
+        <div class="side-content-container">
+          <div class="content-box">
+            <h2 class="content-heading-small">Quick Links</h2>
+            <h3>Medialog</h3>
+            <ul>
+              <li><a href="">100 Medias</a></li>
+              <li><a href="">Music</a></li>
+              <li><a href="">Books</a></li>
+              <li><a href="">Movies</a></li>
+              <li><a href="">TV</a></li>
+              <li><a href="">Games</a></li>
+              <li><a href="">Board Games</a></li>
+            </ul>
+            
+            <h3>Creations</h3>
+            <ul>
+              <li><a href="">Digital & Traditional Art</a></li>
+              <li><a href="">Graphics, Rendering & Tech Art</a></li>
+              <li><a href="">Misc Programming</a></li>
+              <li><a href="">Writing</a></li>
+                <ul>
+                  <li><a href="">OC Zone</a></li>
+                </ul>
+              <li><a href="">Model Making</a></li>
+              <li><a href="">Crochet</a></li>
+              <li><a href="">Cooking</a></li>
+              <li><a href="">Game Dev</a></li>
+            </ul>
+            
+            <h3>Other Hobbies</h3>
+            <ul>
+              <li><a href="">Fashion</a></li>
+              <li><a href="">Boats & Shipwrecks</a></li>
+              <li><a href="">Fruit Sticker Collection</a></li>
+              <li><a href="">Magic & Mysticism</a></li>
+              <li><a href="">Museums</a></li>
+              <li><a href="">Geography Trivia</a></li>
+            </ul>
+          </div>
+          
         </div>
       </div>
     </div>

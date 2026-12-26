@@ -170,10 +170,31 @@
   
   /* Header styles */
   .header {
-    background-color: var(--blue);
+    /* background-color: var(--blue); */
     display: block;
-    padding: 14px 16px;
-    width: 500px;
+    padding: 0px 16px;
+    padding-top: 1em;
+    width: full;
+    line-height: 0.8em;
+    text-decoration: none;
+    font-family: "Home Video";
+  }
+
+  .header:hover {
+    text-decoration: underline;
+  }
+
+  .header h1 {
+    font-size: 40px;
+  }
+
+  .header:hover h2 span {
+    display: none
+  }
+
+  .header:hover h2:before {
+    content: '𓆟 𓆞 𓆝𓆟 𓆞 𓆝';
+    text-decoration: underline;
   }
   
   /* Navbar styles */
@@ -233,16 +254,6 @@
     max-width: 250px;
   }
 
-  .profile {
-    background-color: var(--lighter-blue);
-    border-style: solid;
-    border-width: 14px;
-    border-color: #0B65FF;
-    border-radius: 50%;
-    margin-bottom: -20px;
-  }
-  
-
   /* Center column */
   .main-content-container {
     display: flex;
@@ -259,6 +270,29 @@
     border-style: solid;
     border-width: 1px 6px 6px 1px;
     border-color: #0B65FF;
+  }
+
+  .horizontal-content {
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 14px 16px;
+  }
+
+  .horizontal-flex {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+  }
+
+  .profile {
+    background-color: var(--lighter-blue);
+    border-style: solid;
+    border-width: 3px;
+    border-color: #0B65FF;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
   }
   
   /* Update log */
