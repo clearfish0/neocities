@@ -184,6 +184,10 @@
     text-decoration: underline;
   }
 
+  .header:visited{
+    color:inherit
+  }
+
   .header h1 {
     font-size: 40px;
   }
@@ -293,6 +297,73 @@
     border-radius: 50%;
     width: 100px;
     height: 100px;
+  }
+
+  /* content grid for center column */
+  .content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 5px;
+    padding-top: 30px;
+    gap: 5px;
+  }
+
+  .content-grid-item {
+    background-color: var(--blue);
+    color: #000;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    text-decoration: none;
+  }
+
+  .content-grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+  }
+
+  .content-grid-item:hover img {
+    filter: brightness(100%);
+  }
+
+  .content-grid-item p {
+    padding: 10px;
+    margin: 0px;
+    background-color: var(--dark-blue);
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--lighter-blue);
+    font-family: "Home Video";
+  }
+
+  .content-grid-item span {
+    visibility: hidden;
+  }
+
+  .content-grid-item:hover .span-hide {
+    visibility: visible;
+  }
+
+  .content-grid-item-imageless {
+    background-color: var(--dark-blue);
+    color: var(--lighter-blue);
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Home Video";
+  }
+
+  .content-grid-item-imageless span {
+    visibility: hidden;
+  }
+
+  .content-grid-item-imageless:hover .span-hide {
+    visibility: visible;
   }
   
   /* Update log */
