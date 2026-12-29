@@ -160,9 +160,6 @@ html {
     color: black;
     font-family: "Pixel Operator";
     font-size: 1em;
-
-    /* background-image: url("./images/gridlight.png");
-    background-repeat: repeat; */
   }
   
   html,body { min-height:100%; }
@@ -312,6 +309,10 @@ html {
     aspect-ratio: 1;
     border: 1px solid var(--lighter-blue);
     text-align: center;
+  }
+
+  .content-bar-item:hover {
+    background-color: rgba(255,255,255, 0.7);
   }
   
   .content-box {
