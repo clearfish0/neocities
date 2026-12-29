@@ -158,6 +158,7 @@ html {
   }
 
   .header-links a {
+    color: var(--blue);
     padding: 2px;
     text-decoration: underline dotted;
     border: 1px solid rgba(0,0,0,0);
