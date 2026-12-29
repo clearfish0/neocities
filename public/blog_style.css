@@ -293,6 +293,11 @@ html {
     visibility: visible;
   }
 
+  .blog-post:hover .blog-date {
+    visibility: visible;
+    padding-left: 10px;
+  }
+
   .blog-select {
     background-color: var(--blue);
     height:100%;
