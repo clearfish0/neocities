@@ -41,40 +41,6 @@ html {
   --purple: #CA80FE;
 }
 
-/* animations */
-@keyframes wiggle {
-  0% {
-    transform: rotate(-1deg);
-  }
-
-  50% {
-    transform: rotate(1deg);
-  }
-  
-  100% {
-    transform: rotate(-1deg);
-  }
-}
-
-@keyframes flash {
-  0% {
-    background-color: var(--blue);
-  }
-
-  50% {
-    background-color: var(--lighter-blue);
-  }
-  
-  75% {
-    background-color: var(--blue);
-  }
-  
-  100% {
-    background-color: var(--lighter-blue);
-  }
-}
-
-
  /* Mobile styles */
  /*https://www.geeksforgeeks.org/css/how-to-target-specific-screen-sizes-or-devices-with-css/*/
 @media (max-width: 1000px) {
@@ -250,6 +216,7 @@ html {
     text-decoration: none;
     padding: 2px;
     margin-top:10px;
+    border: 1px solid var(--blue);
   }
 
   .side-content a:hover {
@@ -271,6 +238,8 @@ html {
     padding-right:5px;
     overflow-x: hidden;
     overflow-y:scroll;
+    background-image: url("./images/dotcrosslight.png");
+    background-repeat: repeat;
   }
 
   .blog-post {
@@ -280,14 +249,14 @@ html {
     height: 50px;
     border: 1px dotted var(--blue);
     align-items: center;
-    /* padding-left: 16px; */
     gap: 30px;
     text-decoration: none;
     color: var(--blue);
+    background: linear-gradient(90deg,rgba(227, 248, 255, 1) 0%, rgba(236, 222, 255, 0) 100%);
   }
 
   .blog-post:hover {
-    background-color: rgba(11, 101, 255, 0.1);
+    background: linear-gradient(90deg,rgba(11, 101, 255, 0.1) 0%, rgba(236, 222, 255, 0) 100%);
   }
 
   .blog-post:hover .blog-select {
