@@ -204,6 +204,7 @@ html {
     color: var(--light-purple);
     font-family: "Home video";
     text-align:center;
+    line-height: 50%;
   }
 
   .side-content-top hr {
