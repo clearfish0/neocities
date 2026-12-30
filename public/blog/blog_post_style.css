@@ -133,7 +133,7 @@ html {
   }
 
   .main {
-    height: 100%;
+    height: auto;
   }
   
   .header {
@@ -199,6 +199,7 @@ html {
     max-width: 50em;
     margin: 0 auto;
     border-left: 1px solid var(--blue);
+    padding-bottom: 6em;
   }
 
   .main-content-container h2 {
