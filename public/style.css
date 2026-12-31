@@ -212,6 +212,12 @@ html {
     margin-top: 40px;
   }
   
+  .footer p {
+    text-align: center;
+    margin: 0px;
+    color: var(--blue);
+  }
+  
   .footer-links {
     /* background-color: var(--blue); */
     display: flex;
