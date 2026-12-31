@@ -359,7 +359,7 @@ html {
   .content-box {
     background-color: var(--lighter-blue);
     padding: 8px 30px 16px 30px;
-    background-image: url("./images/dotcrosslight.png");
+    background-image: url("./images/background-pixels/dotcrosslight.png");
     background-repeat: repeat;
     border: 1px solid var(--blue);
   }
@@ -385,6 +385,15 @@ html {
     border-radius: 50%;
     width: 100px;
     height: 100px;
+  }
+
+  .content-left {
+    width: 90%;
+  }
+
+  .content-right {
+    width: 90%;
+    align-self: end;
   }
   
   /* content grid for center column */

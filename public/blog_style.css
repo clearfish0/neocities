@@ -128,7 +128,7 @@ html {
     color: black;
     font-family: "Pixel Operator";
     font-size: 1em;
-    background-image: url("./images/bayerlight.png");
+    background-image: url("./images/background-pixels/bayerlight.png");
     background-repeat: repeat;
   }
   
@@ -238,7 +238,7 @@ html {
     padding-right:5px;
     overflow-x: hidden;
     overflow-y:scroll;
-    background-image: url("./images/dotcrosslight.png");
+    background-image: url("./images/background-pixels/dotcrosslight.png");
     background-repeat: repeat;
   }
 
