@@ -395,7 +395,15 @@ html {
     width: 90%;
     align-self: end;
   }
-  
+
+  .extended-bottom {
+    padding-bottom: 80px;
+  }
+
+  .margin-top-reduce {
+    margin-top: -70px;
+  }
+
   /* content grid for center column */
   .content-grid {
     display: grid;
