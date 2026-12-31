@@ -322,6 +322,15 @@ html {
     border: 1px solid var(--blue);
     text-decoration: underline dotted;
   }
+
+  .navbar-sub-item-selected {
+    padding: 7px 16px;
+    display: flex;
+    overflow: visible;
+    background: linear-gradient(90deg, rgba(227, 248, 255, 1) 0%, rgba(202,128,254, 1) 100%);
+    color: var(--blue);
+    border: 1px solid var(--blue);
+  }
   
   /* Main content styles */
   .content {
@@ -527,6 +536,14 @@ html {
   
   /* Table styles */
   .likes-table {
+    background-color: #fff;
+    width: 100%;
+    border: 1px solid;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+  .links-table {
     background-color: #fff;
     width: 100%;
     border: 1px solid;
